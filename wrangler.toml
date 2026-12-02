@@ -13,4 +13,4 @@ run_worker_first = ["/api/*"]
 # and paste its ID below.
 [[kv_namespaces]]
 binding = "POSTIMET"
-id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"
+id = "ed3866d473664a2f8df1303dc22cfcdf"
