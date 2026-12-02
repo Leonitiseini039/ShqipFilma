@@ -1,0 +1,16 @@
+name = "shqipfilma"
+main = "worker.js"
+compatibility_date = "2026-12-02"
+
+[assets]
+directory = "./"
+binding = "ASSETS"
+# Run the Worker first for the API so it is never shadowed by a static file.
+run_worker_first = ["/api/*"]
+
+# KV namespace that stores the posts.
+# Create it once (Workers & Pages > KV > Create, or `npx wrangler kv namespace create POSTIMET`)
+# and paste its ID below.
+[[kv_namespaces]]
+binding = "POSTIMET"
+id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"
